@@ -3,7 +3,7 @@
 ![Github Build](https://github.com/OpenEnergyDashboard/OED/workflows/Build/badge.svg)
 
 
-*My contribution: PR #1570, a Mocha test for grouped 7-day bar charts (merged).*
+*My contribution: with two teammates, wrote PR #1570, a Mocha test for grouped 7-day bar charts (merged).*
 
 Open Energy Dashboard is a user-friendly way to display energy information from smart energy meters or uploaded via CSV files. It is available to anyone and is optimized for non-technical users with a simple interface that provides access to your organization's energy data. To learn more, see [our website](https://openenergydashboard.org/).
 
